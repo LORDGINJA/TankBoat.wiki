@@ -3,3 +3,8 @@ Welcome to the TankBoat wiki!
 # Construction
 To construct the TankBoat we will be using 3D printed parts to build the boat and tank head, motors to move the boat and tank head, and arduinos to control the motors.
 ## 3D Printing
+For the hull we will be using two different pieces, printing each one twice.
+![One of the pieces of the hull](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Hull2.JPG)
+![The other piece of the hull](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Hull1.JPG)
+We will also print out the tank head and barrel.
+![Picture of the barrel](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Barrel.JPG)
