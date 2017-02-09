@@ -8,10 +8,12 @@ For the hull we will be using two different pieces, printing each one twice.
 ![The other piece of the hull](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Hull1.JPG)
 We will also print out the tank head and barrel.
 ![Picture of the barrel](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Barrel.JPG)
+![Picture of the tank head](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Head.JPG)
 
 ## The Motors
-
-
+![Cutting holes for the spoons](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Drill.JPG)
+![Glueing the spoons in](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Glueing.JPG)
+![First prototype completed](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Motor.MOV)
 
 # Requests
 [USB Cable for remote control](https://hobbyking.com/en_us/hobby-king-2-4ghz-6ch-tx-usb-cable.html)
