@@ -15,6 +15,8 @@ We will also print out the tank head and barrel.
 ![Glueing the spoons in 2/10/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Glueing.JPG)
 ![Progress of the holes 2/10/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Drilling.JPG)
 [First motor prototype complete 2/10/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Motor.MOV)
+
+## The Servos
 [Servo prototype  2/17/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/IMG_3514.MOV)
 
 # Requests
