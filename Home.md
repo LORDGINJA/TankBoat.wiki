@@ -11,10 +11,11 @@ We will also print out the tank head and barrel.
 ![Picture of the tank head](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Head.JPG)
 
 ## The Motors
-![Cutting holes for the spoons](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Drill.JPG)
-![Glueing the spoons in](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Glueing.JPG)
-![Progress of the holes](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Drilling.JPG)
-[First prototype complete](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Motor.MOV)
+![Cutting holes for the spoons 2/10/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Drill.JPG)
+![Glueing the spoons in 2/10/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Glueing.JPG)
+![Progress of the holes 2/10/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Drilling.JPG)
+[First motor prototype complete 2/10/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Motor.MOV)
+[Servo prototype  2/17/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/IMG_3514.MOV)
 
 # Requests
 [USB Cable for remote control](https://hobbyking.com/en_us/hobby-king-2-4ghz-6ch-tx-usb-cable.html)
