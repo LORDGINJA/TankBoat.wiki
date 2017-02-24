@@ -19,5 +19,11 @@ We will also print out the tank head and barrel.
 ## The Servos
 [Servo prototype  2/17/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/IMG_3514.MOV)
 
+# Software
+## Our Code
+For the TankBoat we will be programming arduinos. 
+## Downloaded Resources
+![The GitHub Repository that we downloaded for the IR remote 2/24/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/GitHubpic.JPG)
+
 # Requests
 [USB Cable for remote control](https://hobbyking.com/en_us/hobby-king-2-4ghz-6ch-tx-usb-cable.html)
