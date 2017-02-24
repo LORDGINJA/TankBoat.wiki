@@ -5,9 +5,9 @@ To construct the TankBoat we will be using 3D printed parts to build the boat an
 ## 3D Printing
 For the hull we will be using two different pieces, printing each one twice.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Hull2.JPG)
+
 One of the pieces of the hull.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Hull1.JPG)
-
 The other piece of the hull.
 
 We will also print out the tank head and barrel.
