@@ -13,6 +13,7 @@ We use the Afinia program to print
 3D Printing
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/printer.JPG)
 [Printing](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/printer.MOV)
+
 [Printing pt2](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/printing.mp4)
 
 For the hull we will be using two different pieces, printing each one twice.
