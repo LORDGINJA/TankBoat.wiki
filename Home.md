@@ -55,4 +55,5 @@ For the TankBoat we will be programming arduinos.
 The GitHub Repository that we downloaded for the IR remote 2/24/17
 
 # Requests
-[USB Cable for remote control](https://hobbyking.com/en_us/hobby-king-2-4ghz-6ch-tx-usb-cable.html)
+[Acrylic Paint Set](https://www.amazon.com/Acrylic-Paint-Set-Professional-MyArtscape/dp/B00X3O70B2/ref=sr_1_11?s=arts-crafts&ie=UTF8&qid=1491322395&sr=1-11&keywords=acrylic+paint+set)
+[Popsicle Sticks](https://www.amazon.com/Simply-Wood-Craft-Sticks-1000/dp/B0033F7YQW/ref=sr_1_2?s=arts-crafts&ie=UTF8&qid=1491322652&sr=1-2&keywords=popsicle+sticks+1000)
