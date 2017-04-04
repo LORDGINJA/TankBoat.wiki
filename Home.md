@@ -10,6 +10,10 @@ To construct the TankBoat we will be using 3D printed parts to build the boat an
 We use the Afinia program to print
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/thisthing.JPG) 4-3-17
 
+3D Printing
+![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/printer.JPG)
+[Printing](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/printer.MOV)
+[Printing pt2](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/printing.mp4)
 
 For the hull we will be using two different pieces, printing each one twice.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Hull2.JPG)
@@ -39,7 +43,7 @@ Progress of the holes 2/10/17
 First motor prototype complete 2/10/17
 
 ## The Servos
-[](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/IMG_3514.MOV)
+[Servo Prototype 2/17/17](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/IMG_3514.MOV)
 Servo prototype  2/17/17
 
 # Software
