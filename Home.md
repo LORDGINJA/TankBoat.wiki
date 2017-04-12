@@ -30,8 +30,6 @@ Picture of the barrel
 
 Picture of the tank head
 
-![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/madehull.JPG)
-Finsihed Hull 4-3-17
 
 ## The Motors
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Drill.JPG)
@@ -53,6 +51,10 @@ For the TankBoat we will be programming arduinos.
 ## Downloaded Resources
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/GitHubpic.JPG)
 The GitHub Repository that we downloaded for the IR remote 2/24/17
+
+##Finished Printing Hull
+![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/madehull.JPG)
+Finsihed Hull 4-3-17
 
 # Requests
 [Acrylic Paint Set](https://www.amazon.com/Acrylic-Paint-Set-Professional-MyArtscape/dp/B00X3O70B2/ref=sr_1_11?s=arts-crafts&ie=UTF8&qid=1491322395&sr=1-11&keywords=acrylic+paint+set)
