@@ -6,7 +6,7 @@ Midway Presentation   3-3-17
 # Construction
 To construct the TankBoat we will be using 3D printed parts to build the boat and tank head, motors to move the boat and tank head, and arduinos to control the motors.
 ## 3D Printing
-
+ 
 We use the Afinia program to print
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/thisthing.JPG) 4-3-17
 
@@ -52,7 +52,7 @@ For the TankBoat we will be programming arduinos.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/GitHubpic.JPG)
 The GitHub Repository that we downloaded for the IR remote 2/24/17
 
-##Finished Printing Hull
+## Finished Printing Hull
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/madehull.JPG)
 Finsihed Hull 4-3-17
 
