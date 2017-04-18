@@ -48,9 +48,6 @@ Servo prototype  2/17/17
 # Software
 ## Our Code
 For the TankBoat we will be programming arduinos. 
-## Downloaded Resources
-![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/GitHubpic.JPG)
-The GitHub Repository that we downloaded for the IR remote 2/24/17
 
 ## Finished Printing Hull
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/madehull.JPG)
