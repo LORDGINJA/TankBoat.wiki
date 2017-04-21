@@ -7,3 +7,11 @@ The GitHub Repository that we downloaded for the IR remote 4/13
 
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Downloaded%20Code.JPG)
 The code that we downloaded for the IR remote 4/13
+
+# 4/17 - 4/21
+
+We hooked up the IR receiver
+![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Reciever.JPG)
+
+And we started working on the remote
+![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Controller.JPG)
