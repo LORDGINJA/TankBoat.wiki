@@ -15,3 +15,9 @@ We hooked up the IR receiver
 
 And we started working on the remote
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Controller.JPG)
+
+# 4/24 - 4/28
+
+We began painting the boat
+![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Painting1.JPG)
+
