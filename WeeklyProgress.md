@@ -21,8 +21,13 @@ And we started working on the remote
 We began painting the hull.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/Painting1.JPG)
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/painting2.JPG?raw=true)
+
 We began painting the tank head.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/painting3.JPG?raw=true)
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/painted.JPG?raw=true)
+
 We began painting the barrel.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/painting4.JPG?raw=true)
+
+We have also worked more on the code and are close to completion.![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/coding.JPG?raw=true)
+
