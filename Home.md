@@ -54,8 +54,11 @@ For the TankBoat we will be programming arduinos.
 Finsihed Hull 4-3-17
 
 # Requests
-[Acrylic Paint Set](https://www.amazon.com/Acrylic-Paint-Set-Professional-MyArtscape/dp/B00X3O70B2/ref=sr_1_11?s=arts-crafts&ie=UTF8&qid=1491322395&sr=1-11&keywords=acrylic+paint+set)
+[Acrylic Paint Set(Recieved)](https://www.amazon.com/Acrylic-Paint-Set-Professional-MyArtscape/dp/B00X3O70B2/ref=sr_1_11?s=arts-crafts&ie=UTF8&qid=1491322395&sr=1-11&keywords=acrylic+paint+set)
 
-[Popsicle Sticks](https://www.amazon.com/Simply-Wood-Craft-Sticks-1000/dp/B0033F7YQW/ref=sr_1_2?s=arts-crafts&ie=UTF8&qid=1491322652&sr=1-2&keywords=popsicle+sticks+1000)
+[Popsicle Sticks(Recieved)](https://www.amazon.com/Simply-Wood-Craft-Sticks-1000/dp/B0033F7YQW/ref=sr_1_2?s=arts-crafts&ie=UTF8&qid=1491322652&sr=1-2&keywords=popsicle+sticks+1000)
 
 [Kiddy Pool](https://www.amazon.com/Intex-Swim-Center-Family-Inflatable/dp/B000L8EEPS/ref=sr_1_3?ie=UTF8&qid=1491408100&sr=8-3&keywords=kid+pool)
+
+[Outdoor Polyurethane ](https://www.amazon.com/gp/product/B0031ZO9AI/ref=as_li_ss_tl?ie=UTF8&linkCode=sl1&tag=acrylicpainti-20&linkId=e0bea00b6ef7adf27e3d49488eb0068b)
+
