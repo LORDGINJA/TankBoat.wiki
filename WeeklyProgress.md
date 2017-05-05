@@ -36,5 +36,8 @@ We have also worked more on the code and are close to completion.![](https://git
 This week was AP testing so we were out of the classroom, most days. However, we did start rebuilding the breadboard due to a short in the previous one. 
 ![breadboard](https://github.com/LORDGINJA/TankBoat/blob/39dd4fed06d0e7311992d23f8a63a6f21c4c0ace/20170505_083517.jpg?raw=true)
 
+We have finished creating the motors.
+[The motors in action](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/IMG_3701.MOV)
+
 
 
