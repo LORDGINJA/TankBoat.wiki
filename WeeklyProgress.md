@@ -34,8 +34,7 @@ We have also worked more on the code and are close to completion.![](https://git
 # 5/1 - 5/5
 
 This week was AP testing so we were out of the classroom, most days. However, we did start rebuilding the breadboard due to a short in the previous one. 
-[breadboard](https://github.com/LORDGINJA/TankBoat/blob/39dd4fed06d0e7311992d23f8a63a6f21c4c0ace/20170505_083517.jpg?raw=true)
-
+![breadboard](https://github.com/LORDGINJA/TankBoat/blob/39dd4fed06d0e7311992d23f8a63a6f21c4c0ace/20170505_083517.jpg?raw=true)
 
 
 
