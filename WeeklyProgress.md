@@ -47,7 +47,9 @@ This week we worked on connecting the servos
 
 We also hooked up the receiver to the second arduino.
 
-We also finished painting the hull
+We also finished painting the hull.
+![](TankBoat/Documentation/20170510_085350.jpg)
+
 
 
 
