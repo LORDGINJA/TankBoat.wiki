@@ -41,17 +41,11 @@ This week was AP testing so we were out of the classroom, most days. However, we
 We have finished creating the motors.
 [The motors in action](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/IMG_3701.MOV)
 
-#5/8 - 5/12
+# 5/8 - 5/12
 
 This week we worked on connecting the servos 
 
 We also hooked up the receiver to the second arduino.
 
 We also finished painting the hull.
-![](TankBoat/Documentation/20170510_085350.jpg)
-
-
-
-
-
-
+![hull paint](TankBoat/Documentation/20170510_085350.jpg)
