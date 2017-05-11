@@ -28,6 +28,8 @@ We began painting the tank head.
 
 We began painting the barrel.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/painting4.JPG?raw=true)
+![](TankBoat/20170508_103823.jpg)
+
 
 We have also worked more on the code and are close to completion.![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/coding.JPG?raw=true)
 
@@ -38,6 +40,16 @@ This week was AP testing so we were out of the classroom, most days. However, we
 
 We have finished creating the motors.
 [The motors in action](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/IMG_3701.MOV)
+
+#5/8 - 5/12
+
+This week we worked on connecting the servos 
+
+We also hooked up the receiver to the second arduino.
+
+We also finished painting the hull
+
+
 
 
 
