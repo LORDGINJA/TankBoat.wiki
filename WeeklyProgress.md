@@ -28,10 +28,7 @@ We began painting the tank head.
 
 We began painting the barrel.
 ![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/painting4.JPG?raw=true)
-![](TankBoat/20170508_103823.jpg)
-
-
-We have also worked more on the code and are close to completion.![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/coding.JPG?raw=true)
+![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/20170510_085350.jpg)e code and are close to completion.![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/coding.JPG?raw=true)
 
 # 5/1 - 5/5
 
@@ -48,4 +45,4 @@ This week we worked on connecting the servos
 We also hooked up the receiver to the second arduino.
 
 We also finished painting the hull.
-![hull paint](TankBoat/Documentation/20170510_085350.jpg)
+![](https://github.com/LORDGINJA/TankBoat/blob/master/Documentation/20170510_085350.jpg)
